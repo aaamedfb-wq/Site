@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minha carteirinha — Sanguinária · AAAMEDFB</title>
+  <meta name="description" content="Área exclusiva do associado da Sanguinária (AAAMEDFB): carteirinha digital, dados pessoais e pagamento da assinatura.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b1c33">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500..900&amp;family=IBM+Plex+Mono:wght@500;600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="auth-page member-page">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>AAAMEDFB · Área do associado</span>
+      <span>Acesso exclusivo</span>
+    </div>
+  </div>
+
+  <header class="site-header scrolled">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sanguinária · AAAMEDFB — início">
+        <img class="brand-mascot" src="assets/img/lobo.webp" alt="" width="420" height="587" aria-hidden="true">
+        <span class="brand-name">Sanguinária<small>AAAMEDFB · Medicina</small></span>
+      </a>
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Voltar ao site</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ▸ CONTA SEM ASSOCIAÇÃO: convite para assinar -->
+    <section class="auth-wrap member-gate" id="memberGate" aria-labelledby="gate-title" hidden>
+      <div class="gate-card">
+        <span class="gate-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="10.5" width="16" height="10.5" rx="1.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 14.5v3"/></svg>
+        </span>
+        <p class="eyebrow">Área do associado</p>
+        <h1 id="gate-title">Falta só <span>assinar</span></h1>
+        <p class="gate-text" data-gate-state="new">Sua conta já está pronta, <strong data-gate-name>membro</strong>. Para liberar a carteirinha de associado, preencha sua ficha com foto, escolha a forma de pagamento e conclua o pagamento na nova aba.</p>
+        <p class="gate-text" data-gate-state="pending" hidden>Sua ficha e sua foto já foram enviadas ao Google Forms. Falta concluir o pagamento na aba de pagamento para liberar a carteirinha.</p>
+        <p class="gate-account">Conectado como <strong data-gate-email>—</strong></p>
+        <div class="gate-actions">
+          <a class="btn btn-primary" data-gate-cta href="index.html#membros"><span data-gate-cta-label>Ir para a assinatura</span> <span aria-hidden="true">→</span></a>
+          <button class="btn btn-ghost" type="button" data-logout>Sair da conta</button>
+        </div>
+        <p class="gate-hint" data-gate-state="new">A assinatura fica na seção <strong>Assinatura de membro</strong> da página inicial.</p>
+        <p class="gate-hint" data-gate-state="pending" hidden>O pagamento e o envio do comprovante ao Drive ficam na aba de pagamento.</p>
+      </div>
+    </section>
+
+    <!-- ▸ ÁREA EXCLUSIVA DO ASSOCIADO -->
+    <section class="member-area" id="memberArea" aria-labelledby="member-title" hidden>
+      <div class="container">
+        <div class="member-area-head">
+          <div>
+            <p class="eyebrow">Área do associado</p>
+            <h1 id="member-title">Sua carteirinha <span>da Alcateia</span></h1>
+            <p class="member-area-lead">Bem-vindo(a), <strong data-member-firstname>associado</strong>. Esta é a sua carteirinha digital da Sanguinária, com os dados da sua ficha de associado.</p>
+          </div>
+          <div class="member-area-actions">
+            <span class="member-pill"><span class="member-pill-dot" aria-hidden="true"></span> Associado</span>
+            <a class="btn btn-ghost btn-small" href="#reassociacao">Reassociar</a>
+            <button class="btn btn-ghost btn-small" type="button" data-logout>Sair</button>
+          </div>
+        </div>
+
+        <div class="member-layout">
+          <div class="member-card-col">
+            <!-- Carteirinha -->
+            <article class="id-card" aria-label="Carteirinha de associado da Sanguinária">
+              <div class="id-card-top">
+                <span>Sanguinária · AAAMEDFB</span>
+                <span>Carteirinha de associado</span>
+              </div>
+              <div class="id-card-body">
+                <div class="id-photo">
+                  <img data-member-photo alt="" width="160" height="160" hidden>
+                  <span class="id-photo-empty" data-member-photo-empty>Sem foto</span>
+                </div>
+                <div class="id-info">
+                  <p class="id-kicker">Associado</p>
+                  <h2 class="id-name" data-member-name>—</h2>
+                  <p class="id-course">Medicina · Unioeste</p>
+                  <dl class="id-facts">
+                    <div><dt>RA</dt><dd data-member-ra>—</dd></div>
+                    <div><dt>ID</dt><dd data-member-id>—</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <div class="id-card-foot">
+                <div class="id-valid">
+                  <span>Válida até</span>
+                  <strong data-member-valid>—</strong>
+                </div>
+                <div class="id-stamp" aria-hidden="true">
+                  <span>SNG</span>
+                  <small>AAAMEDFB</small>
+                </div>
+              </div>
+            </article>
+
+            <div class="member-photo-tools">
+              <button class="btn btn-primary btn-small" type="button" data-photo-button>Trocar foto <span aria-hidden="true">↑</span></button>
+              <p class="member-tool-hint">JPG, PNG ou WebP de até 100 MB. A foto é recortada e otimizada para a carteirinha neste navegador.</p>
+              <input id="photoInput" type="file" accept="image/*" data-photo-input hidden>
+            </div>
+            <p class="member-tool-status" data-photo-status role="status" aria-live="polite"></p>
+            <p class="member-tool-error" data-photo-error role="alert" hidden></p>
+          </div>
+
+          <div class="member-panels">
+            <!-- Dados -->
+            <section class="member-panel" aria-labelledby="dados-title">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Seus dados</p>
+                  <h2 id="dados-title">Dados do associado</h2>
+                </div>
+                <button class="btn btn-ghost btn-small" type="button" data-edit-open aria-expanded="false" aria-controls="editForm">Editar dados</button>
+              </div>
+
+              <dl class="member-data-grid">
+                <div><dt>Nome completo</dt><dd data-member-nome>—</dd></div>
+                <div><dt>E-mail da conta</dt><dd data-member-email>—</dd></div>
+                <div><dt>CPF</dt><dd data-member-cpf>—</dd></div>
+                <div><dt>RA</dt><dd data-member-ra2>—</dd></div>
+                <div><dt>Curso</dt><dd>Medicina · Unioeste</dd></div>
+                <div><dt>Situação</dt><dd><span class="status-ok">Associado</span></dd></div>
+                <div><dt>Associado desde</dt><dd data-member-since>—</dd></div>
+                <div><dt>Valores do plano</dt><dd data-member-plan>—</dd></div>
+                <div><dt>Validade</dt><dd data-member-valid2>—</dd></div>
+                <div><dt>ID de associado</dt><dd data-member-id2>—</dd></div>
+              </dl>
+
+              <p class="member-tool-status" data-edit-status role="status" aria-live="polite"></p>
+
+              <form class="member-edit-form" id="editForm" data-edit-form novalidate hidden>
+                <h3>Editar dados da ficha</h3>
+                <div class="member-fields">
+                  <div class="member-field member-field-wide">
+                    <label for="edit-nome">Nome completo</label>
+                    <input id="edit-nome" name="nome" type="text" autocomplete="name" maxlength="120" placeholder="Ex.: Maria Souza" aria-describedby="edit-nome-err" required>
+                    <p class="member-error" id="edit-nome-err" hidden></p>
+                  </div>
+                  <div class="member-field">
+                    <label for="edit-cpf">CPF</label>
+                    <input id="edit-cpf" name="cpf" type="text" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="000.000.000-00" aria-describedby="edit-cpf-err" required>
+                    <p class="member-error" id="edit-cpf-err" hidden></p>
+                  </div>
+                  <div class="member-field">
+                    <label for="edit-ra">RA</label>
+                    <input id="edit-ra" name="ra" type="text" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="Ex.: 123456789" aria-describedby="edit-ra-err" required>
+                    <p class="member-error" id="edit-ra-err" hidden></p>
+                  </div>
+                </div>
+                <p class="member-error member-error-box" id="edit-form-err" role="alert" hidden></p>
+                <div class="member-edit-actions">
+                  <button class="btn btn-primary btn-small" type="submit">Salvar alterações</button>
+                  <button class="btn btn-ghost btn-small" type="button" data-edit-cancel>Cancelar</button>
+                </div>
+                <p class="member-tool-hint">As alterações valem para a carteirinha neste navegador. A ficha enviada à diretoria não é atualizada sozinha: se precisar corrigir algo na planilha, fale pelo e-mail cadastrado na aba Contato.</p>
+              </form>
+            </section>
+
+            <!-- Pagamento -->
+            <section class="member-panel member-payment" aria-labelledby="pagamento-title">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Pagamento</p>
+                  <h2 id="pagamento-title">Assinatura da Alcateia</h2>
+                </div>
+              </div>
+              <p class="member-payment-lead">Seu plano é <strong data-member-plan2>—</strong>. O pagamento está confirmado neste navegador; se precisar falar com a diretoria, use o e-mail <a class="member-mail-link" data-member-email-link href="mailto:">—</a>.</p>
+              <div class="member-paybox" data-member-paybox></div>
+            </section>
+
+            <!-- Reassociação -->
+            <section class="member-panel member-renewal" id="reassociacao" aria-labelledby="renewal-title">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Reassociação</p>
+                  <h2 id="renewal-title">Renovar a assinatura</h2>
+                </div>
+              </div>
+              <p class="member-payment-lead">Sua carteirinha é válida até <strong data-renewal-validity>—</strong>. A reassociação renova por mais um período, mantendo seu ID e sua carteirinha.</p>
+              <p class="member-tool-status" data-renewal-status role="status" aria-live="polite"></p>
+
+              <fieldset class="member-pay">
+                <legend>Forma de pagamento da reassociação</legend>
+                <div class="member-pay-options">
+                  <label class="pay-option">
+                    <input class="pay-option-input" type="radio" name="renewalMethod" value="pix" data-renewal-method>
+                    <span class="pay-option-body">
+                      <span class="pay-option-text">
+                        <strong>Pix</strong>
+                        <small><span data-renewal-pix-price>R$ 100,00</span></small>
+                      </span>
+                    </span>
+                  </label>
+                  <label class="pay-option">
+                    <input class="pay-option-input" type="radio" name="renewalMethod" value="link" data-renewal-method>
+                    <span class="pay-option-body">
+                      <span class="pay-option-text">
+                        <strong>Link digital</strong>
+                        <small><span data-renewal-link-price>R$ 115,00</span></small>
+                      </span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="member-paybox" data-renewal-panel="pix" hidden>
+                <p class="paybox-kicker" data-renewal-pix-plan>Reassociação · Pix</p>
+                <div class="paybox-method" data-renewal-pix-ready hidden>
+                  <p class="paybox-label">Chave Pix</p>
+                  <div class="paybox-copy">
+                    <code class="paybox-key" data-renewal-pix-key>—</code>
+                    <button class="btn btn-small btn-primary" type="button" data-renewal-pix-copy aria-label="Copiar chave Pix da reassociação">Copiar chave</button>
+                  </div>
+                  <p class="paybox-meta" data-renewal-pix-name hidden></p>
+                  <p class="paybox-meta" data-renewal-pix-value></p>
+                </div>
+                <p class="paybox-text" data-renewal-pix-missing hidden></p>
+                <p class="member-copy-status" data-renewal-copy-status role="status" aria-live="polite"></p>
+              </div>
+
+              <form class="receipt-box" data-renewal-receipt-form novalidate hidden>
+                <h3>Comprovante do Pix</h3>
+                <p class="receipt-hint" id="renewal-receipt-hint">O comprovante é validado neste navegador e enviado à pasta da diretoria no Google Drive. Depois do envio, a validade da carteirinha é renovada.</p>
+                <p class="receipt-hint" data-renewal-upload-missing hidden></p>
+                <input id="renewal-receipt" name="renewalReceipt" type="file" accept="application/pdf,image/png,.pdf,.png" hidden data-renewal-receipt-input aria-label="Escolher comprovante da reassociação em PDF ou PNG" aria-describedby="renewal-receipt-hint renewal-receipt-err">
+                <div class="receipt-actions">
+                  <button class="btn btn-ghost btn-small" type="button" data-renewal-receipt-trigger>Escolher comprovante</button>
+                  <span class="receipt-file" data-renewal-receipt-file>Nenhum arquivo escolhido</span>
+                </div>
+                <p class="member-error" id="renewal-receipt-err" data-renewal-receipt-err role="alert" hidden></p>
+                <div class="receipt-selected" data-renewal-receipt-selected hidden>
+                  <p class="receipt-selected-name" data-renewal-receipt-name></p>
+                  <p class="receipt-selected-meta" data-renewal-receipt-meta></p>
+                </div>
+                <button class="btn btn-primary btn-block" type="submit" data-renewal-receipt-submit disabled><span data-renewal-receipt-submit-label>Enviar comprovante e renovar</span> <span aria-hidden="true">→</span></button>
+              </form>
+
+              <div class="member-confirm-box" data-renewal-panel="link" hidden>
+                <p class="member-confirm-title">Pague no InfinitePay</p>
+                <p class="member-confirm-text">O botão abre o link da reassociação em outra aba. Depois de pagar, volte e confirme para renovar a carteirinha.</p>
+                <a class="btn btn-primary btn-block" data-renewal-link href="#" target="_blank" rel="noopener">Abrir pagamento da reassociação <span aria-hidden="true">↗</span></a>
+                <button class="btn btn-primary btn-block" type="button" data-renewal-confirm><span data-renewal-confirm-label>Já paguei — renovar carteirinha</span> <span aria-hidden="true">→</span></button>
+                <p class="paybox-text" data-renewal-link-missing hidden></p>
+              </div>
+
+              <p class="member-error member-error-box" data-renewal-error role="alert" hidden></p>
+              <div class="member-step-actions" data-renewal-actions hidden>
+                <button class="btn btn-ghost btn-small" type="button" data-renewal-cancel>Cancelar reassociação</button>
+              </div>
+            </section>
+
+            <p class="member-local-note">Sua conta, sua ficha, sua foto, o pagamento e o histórico de reassociação ficam salvos apenas neste navegador. O comprovante Pix é enviado à pasta do Google Drive da diretoria. A diretoria confere a ficha na planilha do Google Forms, os comprovantes no Drive e o pagamento no Pix ou no InfinitePay; se trocar de aparelho, a carteirinha não aparece automaticamente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <noscript>
+      <p class="noscript-note">Ative o JavaScript do navegador e entre na sua conta para acessar a área do associado.</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer footer-min">
+    <div class="container footer-bottom">
+      <span>© <span id="ano">2026</span> Sanguinária · AAAMEDFB</span>
+      <a href="index.html">Voltar ao site →</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/auth-core.js"></script>
+  <script src="assets/js/membro.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

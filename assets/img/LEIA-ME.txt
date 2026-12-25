@@ -1,0 +1,41 @@
+IMAGENS OFICIAIS — Sanguinária · AAAMEDFB
+=========================================
+
+Os arquivos desta pasta foram gerados a partir dos logos oficiais enviados
+pela diretoria (Logo 1, Logo 2, cabeça do lobo, nomelogo e S - GARRA),
+otimizados para a web e usados na direção visual (editorial impresso):
+
+  logo-oficial.webp     Escudo completo (lobo + MEDICINA UNIOESTE + AAAMEDFB)
+                        → emblema da tela de login do painel do moderador
+                          (admin.html) (900 × 820 px)
+  mascote.webp          Lobo + letreiro AAAMEDFB, sem o círculo
+                        → arte do cartaz principal (hero) da home (760 × 667 px)
+  lobo.webp             Cabeça do lobo
+                        → marca do topo (header) da home e do painel (420 × 587 px)
+  wordmark.webp         Letreiro AAAMEDFB
+                        → logo do rodapé (640 × 197 px)
+  medcof.webp           Lockup da MedCof (ícone + wordmark), fundo transparente
+                        → página de parceria (medcof.html) (1200 × 275 px)
+  medcof-icon.webp      Ícone da MedCof recortado (479 × 480 px)
+                        → cartão de CTA da página de parceria
+  medcof-branco.webp    Lockup da MedCof em branco, para fundos escuros
+                        → reserva para peças escuras (1200 × 275 px)
+  s-garra.webp          Emblema "S - GARRA" (PDF)
+                        → reserva / origem dos favicons; não aparece nas páginas
+                          (560 × 536 px)
+  favicon-32.png / favicon-16.png
+                        → ícone da aba do navegador (emblema S - GARRA)
+  apple-touch-icon.png  → ícone no iPhone/iPad (180 × 180 px)
+  icon-192.png / icon-512.png
+                        → ícone do app no Android/desktop (lobo no azul)
+  icon-maskable-512.png → ícone adaptativo do Android (com zona de segurança)
+
+NÃO apague estes arquivos sem trocar os caminhos no HTML/CSS/manifest.
+Os ícones PNG e as imagens WebP já estão no tamanho certo; se quiser trocar
+alguma imagem, mantenha os mesmos nomes ou atualize as referências em
+index.html, medcof.html, admin.html, assets/css/style.css,
+manifest.webmanifest e sw.js.
+
+A logo da MedCof (medcof.webp, medcof-icon.webp e medcof-branco.webp) foi
+otimizada a partir do arquivo "1 - VERMELHO.png" enviado pela parceira.
+O fundo é transparente; mantenha as proporções originais do lockup.

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel do moderador — Sanguinária · AAAMEDFB</title>
+  <meta name="description" content="Centro editável da Sanguinária — AAAMEDFB: eventos, assinatura de membro, loja, avisos, jogos e contatos do site.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b1c33">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500..900&amp;family=IBM+Plex+Mono:wght@500;600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="auth-page admin-page">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>AAAMEDFB · Painel do moderador</span>
+      <span>Acesso restrito</span>
+    </div>
+  </div>
+
+  <header class="site-header scrolled">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sanguinária · AAAMEDFB — início">
+        <img class="brand-mascot" src="assets/img/lobo.webp" alt="" width="420" height="587" aria-hidden="true">
+        <span class="brand-name">Sanguinária<small>AAAMEDFB · Medicina</small></span>
+      </a>
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Voltar ao site</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ▸ TELA DE LOGIN (somente moderador) -->
+    <section class="auth-wrap" id="gate" aria-labelledby="auth-title">
+      <div class="auth-card">
+        <aside class="auth-side">
+          <div class="auth-side-top">
+            <span>Sanguinária</span>
+            <span>AAAMEDFB</span>
+          </div>
+          <img class="auth-emblem" src="assets/img/logo-oficial.webp" width="900" height="820" alt="" loading="lazy">
+          <div class="auth-side-foot">
+            <p>Medicina Unioeste<br>Francisco Beltrão — PR</p>
+            <p class="auth-side-code">Painel do moderador · 2026</p>
+          </div>
+        </aside>
+
+        <div class="auth-main">
+          <p class="eyebrow">Acesso restrito</p>
+          <h1 id="auth-title">Painel do moderador</h1>
+          <p class="auth-sub">Entre para atualizar os eventos, a assinatura de membro, a loja, os avisos e os contatos que aparecem no site.</p>
+
+          <form id="authForm" novalidate>
+            <div class="auth-group">
+              <label class="auth-label" for="usuario">Usuário</label>
+              <div class="auth-field">
+                <input class="auth-input" id="usuario" name="usuario" type="text" placeholder="Digite seu usuário" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+              </div>
+            </div>
+            <div class="auth-group">
+              <label class="auth-label" for="senha">Senha</label>
+              <div class="auth-field">
+                <input class="auth-input auth-input-pass" id="senha" name="senha" type="password" placeholder="Digite sua senha" autocomplete="current-password" required>
+                <button type="button" class="auth-eye" id="togglePass" aria-label="Mostrar senha" aria-pressed="false">
+                  <svg class="eye-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                  <svg class="eye-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M3 3l18 18"/>
+                    <path d="M10.6 5.6A10.6 10.6 0 0 1 12 5.5c6.4 0 10 6.5 10 6.5a17 17 0 0 1-3.2 4.1M6.4 6.9A17.6 17.6 0 0 0 2 12s3.6 6.5 10 6.5c1.4 0 2.7-.3 3.8-.8"/>
+                    <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <p class="auth-error" id="authError" role="alert" hidden>Usuário ou senha incorretos. Tenta de novo!</p>
+            <button class="btn btn-primary btn-block" type="submit">Entrar no painel <span aria-hidden="true">→</span></button>
+          </form>
+
+          <p class="auth-hint">As alterações ficam salvas neste navegador. Para valer para todos, baixe o arquivo <code>content.js</code> no painel e substitua <code>assets/js/content.js</code> na hospedagem.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ▸ CENTRO EDITÁVEL (aparece após o login) -->
+    <section class="dash" id="dash" hidden aria-labelledby="dash-title">
+      <div class="container">
+        <div class="dash-head">
+          <div>
+            <p class="eyebrow">Centro editável</p>
+            <h1 id="dash-title">Painel do moderador</h1>
+          </div>
+          <div class="dash-actions">
+            <a class="btn btn-ghost btn-small" href="index.html" target="_blank" rel="noopener">Ver site <span aria-hidden="true">↗</span></a>
+            <button class="btn btn-ghost btn-small" id="logout" type="button">Sair <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+        <!-- Publicação para os visitantes -->
+        <section class="publish-box" aria-labelledby="publish-title">
+          <div class="publish-copy">
+            <p class="eyebrow">Publicação</p>
+            <h2 id="publish-title">Como colocar as mudanças no ar</h2>
+            <ol class="publish-steps">
+              <li><strong>Edite e salve</strong> aqui no painel. O site já mostra as mudanças neste navegador.</li>
+              <li>Clique em <strong>Baixar content.js</strong> para gerar o arquivo atualizado.</li>
+              <li>Substitua <code>assets/js/content.js</code> na pasta do site pelo arquivo baixado e reenvie a pasta para a hospedagem.</li>
+            </ol>
+          </div>
+          <div class="publish-actions">
+            <button class="btn btn-primary" id="exportBtn" type="button">Baixar content.js <span aria-hidden="true">↓</span></button>
+            <div class="publish-secondary">
+              <button class="btn btn-ghost btn-small" id="importBtn" type="button">Importar arquivo</button>
+              <button class="btn btn-ghost btn-small" id="discardBtn" type="button">Descartar rascunho local</button>
+              <input id="importFile" type="file" accept=".js,.json,text/javascript,application/json" hidden>
+            </div>
+            <p class="publish-status" id="draftStatus" role="status">Sem alterações locais.</p>
+          </div>
+        </section>
+
+        <!-- Abas -->
+        <div class="admin-tabs" role="tablist" aria-label="Seções editáveis">
+          <button class="admin-tab is-active" id="tab-eventos" type="button" role="tab" aria-selected="true" aria-controls="panel-eventos" data-tab="eventos">Eventos <span class="tab-count" data-count="events">0</span></button>
+          <button class="admin-tab" id="tab-membros" type="button" role="tab" aria-selected="false" aria-controls="panel-membros" data-tab="membros" tabindex="-1">Membros</button>
+          <button class="admin-tab" id="tab-loja" type="button" role="tab" aria-selected="false" aria-controls="panel-loja" data-tab="loja" tabindex="-1">Loja <span class="tab-count" data-count="products">0</span></button>
+          <button class="admin-tab" id="tab-avisos" type="button" role="tab" aria-selected="false" aria-controls="panel-avisos" data-tab="avisos" tabindex="-1">Avisos <span class="tab-count" data-count="notices">0</span></button>
+          <button class="admin-tab" id="tab-faixa" type="button" role="tab" aria-selected="false" aria-controls="panel-faixa" data-tab="faixa" tabindex="-1">Faixa</button>
+          <button class="admin-tab" id="tab-contato" type="button" role="tab" aria-selected="false" aria-controls="panel-contato" data-tab="contato" tabindex="-1">Contato</button>
+        </div>
+
+        <!-- ▸ EVENTOS -->
+        <section class="admin-panel" id="panel-eventos" role="tabpanel" aria-labelledby="tab-eventos" data-panel="eventos">
+          <div class="panel-head">
+            <div>
+              <h2>Eventos</h2>
+              <p class="panel-desc">O primeiro evento da lista vira o cartaz principal da home. Use as setas para mudar a ordem.</p>
+            </div>
+            <button class="btn btn-primary btn-small" type="button" data-new="events">+ Novo evento</button>
+          </div>
+
+          <form class="editor-card" id="form-events" data-form="events" hidden>
+            <h3 data-editor-title>Novo evento</h3>
+            <div class="form-grid">
+              <div class="field field-wide">
+                <label for="ev-title">Título</label>
+                <input id="ev-title" name="title" type="text" maxlength="70" required placeholder="Ex.: Festa de Abertura 2027">
+              </div>
+              <div class="field">
+                <label for="ev-date">Data</label>
+                <input id="ev-date" name="date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="ev-time">Horário</label>
+                <input id="ev-time" name="time" type="text" maxlength="24" required placeholder="Ex.: 22h">
+              </div>
+              <div class="field">
+                <label for="ev-venue">Local</label>
+                <input id="ev-venue" name="venue" type="text" maxlength="70" required placeholder="Ex.: Clube Municipal">
+              </div>
+              <div class="field">
+                <label for="ev-price">Preço</label>
+                <input id="ev-price" name="price" type="text" maxlength="24" required placeholder="Ex.: R$ 25">
+              </div>
+              <div class="field">
+                <label for="ev-lot">Lote / observação <small>(opcional)</small></label>
+                <input id="ev-lot" name="lot" type="text" maxlength="24" placeholder="Ex.: lote 1">
+              </div>
+              <div class="field">
+                <label for="ev-tags">Etiquetas <small>(opcional)</small></label>
+                <input id="ev-tags" name="tags" type="text" maxlength="70" placeholder="Ex.: Festa, *Lote 1">
+                <small class="field-hint">Separe por vírgula. Use <code>*</code> antes para destacar em azul (ex.: <code>*Lote 1</code>).</small>
+              </div>
+              <div class="field field-wide">
+                <label for="ev-link">Link do ingresso <small>(opcional)</small></label>
+                <input id="ev-link" name="link" type="url" maxlength="300" placeholder="https://cheers.com.br/...">
+                <small class="field-hint">Se ficar vazio, o evento aparece sem botão de ingresso.</small>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary btn-small" type="submit">Salvar evento</button>
+              <button class="btn btn-ghost btn-small" type="button" data-cancel>Cancelar</button>
+            </div>
+          </form>
+
+          <div class="admin-list" data-list="events"></div>
+        </section>
+
+        <!-- ▸ MEMBROS -->
+        <section class="admin-panel" id="panel-membros" role="tabpanel" aria-labelledby="tab-membros" data-panel="membros" hidden>
+          <div class="panel-head">
+            <div>
+              <h2>Assinatura de membro</h2>
+              <p class="panel-desc">Configura a seção “Assinatura de membro” da home, o envio automático ao Google Forms e a aba de pagamento (Pix ou link InfinitePay): valores de associação e reassociação, formas de pagamento, link do formulário, códigos entry.* das perguntas e o envio dos comprovantes Pix para a pasta do Google Drive.</p>
+            </div>
+          </div>
+
+          <div class="member-setup" id="memberSetup" aria-live="polite">
+            <p class="member-setup-title">Situação da inscrição on-line</p>
+            <ul class="member-setup-list">
+              <li data-setup="form"><span class="setup-dot" aria-hidden="true"></span><span data-setup-text>Link do Google Forms: verificando…</span></li>
+              <li data-setup="entries"><span class="setup-dot" aria-hidden="true"></span><span data-setup-text>Códigos entry.*: verificando…</span></li>
+              <li data-setup="receipt"><span class="setup-dot" aria-hidden="true"></span><span data-setup-text>Comprovantes Pix no Drive: verificando…</span></li>
+              <li data-setup="renewal-link"><span class="setup-dot" aria-hidden="true"></span><span data-setup-text>Link da reassociação: verificando…</span></li>
+              <li data-setup="payment"><span class="setup-dot" aria-hidden="true"></span><span data-setup-text>Formas de pagamento: verificando…</span></li>
+            </ul>
+          </div>
+
+          <form class="editor-card editor-card-static" id="form-members" data-form="members">
+            <h3>Google Forms · envio automático</h3>
+            <div class="form-grid">
+              <div class="field field-wide">
+                <label for="mb-formurl">Link público do formulário do Google <small>(obrigatório)</small></label>
+                <input id="mb-formurl" name="memberFormUrl" type="url" maxlength="400" placeholder="https://docs.google.com/forms/d/e/.../viewform" autocapitalize="none" spellcheck="false">
+                <small class="field-hint">Cole o link de visualização ou de envio. O painel guarda sempre em <code>/viewform</code> e o site envia as respostas sozinho para <code>/formResponse</code> em segundo plano ao clicar em “Enviar ficha e abrir pagamento”. Sem o link e os 4 códigos abaixo, o envio é bloqueado com um aviso.</small>
+              </div>
+              <div class="field">
+                <label for="mb-entry-name">Código · Nome completo</label>
+                <input id="mb-entry-name" name="memberEntryName" type="text" maxlength="30" placeholder="entry.1234567890" autocapitalize="none" spellcheck="false">
+              </div>
+              <div class="field">
+                <label for="mb-entry-cpf">Código · CPF</label>
+                <input id="mb-entry-cpf" name="memberEntryCpf" type="text" maxlength="30" placeholder="entry.1234567891" autocapitalize="none" spellcheck="false">
+              </div>
+              <div class="field">
+                <label for="mb-entry-ra">Código · RA</label>
+                <input id="mb-entry-ra" name="memberEntryRa" type="text" maxlength="30" placeholder="entry.1234567892" autocapitalize="none" spellcheck="false">
+              </div>
+              <div class="field">
+                <label for="mb-entry-payment">Código · Forma de pagamento</label>
+                <input id="mb-entry-payment" name="memberEntryPayment" type="text" maxlength="30" placeholder="entry.1234567893" autocapitalize="none" spellcheck="false">
+              </div>
+              <div class="field field-wide">
+                <small class="field-hint">Aceita <code>entry.1234567890</code> ou só os números. O envio preenche Nome completo, CPF (com máscara), RA e Forma de pagamento (<code>Pix</code> ou <code>Link digital</code>).</small>
+              </div>
+            </div>
+
+            <details class="admin-help">
+              <summary>Como configurar o Google Forms da associação</summary>
+              <ol>
+                <li>Monte o formulário com <strong>quatro perguntas obrigatórias</strong>, de resposta curta ou múltipla escolha (sem upload de arquivo): <strong>Nome completo</strong> (resposta curta), <strong>CPF</strong> (resposta curta), <strong>RA</strong> (resposta curta) e <strong>Forma de pagamento</strong> (múltipla escolha com as opções exatas <code>Pix</code> e <code>Link digital</code>). A foto é escolhida no site e fica na carteirinha deste navegador; o formulário não recebe arquivo.</li>
+                <li>Na aba <strong>Respostas</strong>, clique em <strong>Vincular ao Planilhas Google</strong>: as fichas enviadas ficam salvas no Drive da atlética.</li>
+                <li>Em <strong>Configurações → Respostas</strong>, deixe o formulário aceitar respostas de qualquer pessoa com o link (sem restringir a um domínio e sem “Limitar a 1 resposta”).</li>
+                <li>No formulário, clique em <strong>Enviar → ícone de link</strong>, copie o endereço e cole no campo <strong>Link público</strong> acima. O painel aceita tanto <code>/viewform</code> quanto <code>/formResponse</code>.</li>
+                <li>Para achar os códigos <code>entry.*</code>: abra o formulário, clique no menu <strong>⋮ → Receber link pré-preenchido</strong>, preencha uma resposta de exemplo em cada pergunta, clique em <strong>Copiar link</strong> e veja no fim do endereço os parâmetros <code>entry.123456789=...</code>. Cole cada número no campo da pergunta correspondente acima.</li>
+                <li>Salve, faça uma assinatura de teste pela home (com conta de teste), confira a nova linha na planilha do Drive e apague a linha de teste.</li>
+              </ol>
+              <p>O envio acontece no próprio navegador do associado, direto para o <code>/formResponse</code> do Google. Como o site é estático, ele <strong>não lê</strong> as respostas e <strong>não confirma pagamentos de verdade</strong>: a carteirinha é liberada localmente na aba de pagamento (comprovante Pix em PDF/PNG validado no navegador e enviado ao Drive pelo Apps Script, ou confirmação do pagamento no InfinitePay). A diretoria confere a ficha na planilha, os comprovantes na pasta do Drive e o recebimento no Pix/InfinitePay. CPF, RA, foto e senha nunca vão para o <code>content.js</code>.</p>
+              <p>A contagem de membros da home é manual: atualize o campo abaixo com o total de assinaturas confirmadas na planilha.</p>
+            </details>
+
+            <h3 class="form-subtitle">Pagamento, reassociação e números da home</h3>
+            <div class="form-grid">
+              <div class="field">
+                <label for="mb-pixprice">Valor no Pix · associação</label>
+                <input id="mb-pixprice" name="memberPixPrice" type="text" maxlength="24" required placeholder="Ex.: R$ 110,00">
+              </div>
+              <div class="field">
+                <label for="mb-linkprice">Valor no link · associação</label>
+                <input id="mb-linkprice" name="memberLinkPrice" type="text" maxlength="24" required placeholder="Ex.: R$ 130,00">
+              </div>
+              <div class="field">
+                <label for="mb-renewalpix">Valor no Pix · reassociação</label>
+                <input id="mb-renewalpix" name="memberRenewalPixPrice" type="text" maxlength="24" required placeholder="Ex.: R$ 100,00">
+              </div>
+              <div class="field">
+                <label for="mb-renewallink">Valor no link · reassociação</label>
+                <input id="mb-renewallink" name="memberRenewalLinkPrice" type="text" maxlength="24" required placeholder="Ex.: R$ 115,00">
+              </div>
+              <div class="field">
+                <label for="mb-pricenote">Complemento do valor <small>(opcional)</small></label>
+                <input id="mb-pricenote" name="memberPriceNote" type="text" maxlength="30" placeholder="Ex.: por ano">
+              </div>
+              <div class="field">
+                <label for="mb-pixkey">Chave Pix</label>
+                <input id="mb-pixkey" name="memberPixKey" type="text" maxlength="120" placeholder="Ex.: contato@aaamedfb.com.br" autocapitalize="none" spellcheck="false">
+              </div>
+              <div class="field">
+                <label for="mb-pixname">Nome do recebedor do Pix <small>(opcional)</small></label>
+                <input id="mb-pixname" name="memberPixName" type="text" maxlength="80" placeholder="Ex.: AAAMEDFB">
+              </div>
+              <div class="field field-wide">
+                <label for="mb-paylink">Link de pagamento digital (InfinitePay)</label>
+                <input id="mb-paylink" name="memberPaymentLink" type="url" maxlength="400" placeholder="https://link.infinitepay.io/..." autocapitalize="none" spellcheck="false">
+                <small class="field-hint">Aberto em outra aba na página de pagamento; depois de pagar, o associado confirma na própria aba para liberar a carteirinha. O valor do link do InfinitePay precisa ser o mesmo de <strong>Valor no link · associação</strong>. Sem link, o pagamento digital orienta falar pelo e-mail.</small>
+              </div>
+              <div class="field field-wide">
+                <label for="mb-renewalpaylink">Link de pagamento digital · reassociação (InfinitePay)</label>
+                <input id="mb-renewalpaylink" name="memberRenewalPaymentLink" type="url" maxlength="400" placeholder="https://link.infinitepay.io/..." autocapitalize="none" spellcheck="false">
+                <small class="field-hint">O InfinitePay usa um link por valor: crie um link de <strong>R$ 115,00</strong> para a reassociação e cole aqui. Sem ele, a reassociação oferece o Pix e avisa que o link ainda não foi configurado.</small>
+              </div>
+              <div class="field field-wide">
+                <label for="mb-receipturl">URL do envio de comprovantes Pix ao Google Drive</label>
+                <input id="mb-receipturl" name="memberReceiptUploadUrl" type="url" maxlength="400" placeholder="https://script.google.com/macros/s/.../exec" autocapitalize="none" spellcheck="false">
+                <small class="field-hint">Endereço <code>/exec</code> do App da Web criado com o arquivo <code>apps-script/comprovantes-pix.gs</code>. É ele que salva o comprovante na pasta do Drive da diretoria. Sem esta URL, o Pix avisa que o envio ainda não está configurado e não libera a carteirinha.</small>
+              </div>
+              <div class="field">
+                <label for="mb-count">Membros registrados <small>(número exibido na home)</small></label>
+                <input id="mb-count" name="membersCount" type="number" min="0" max="999999" step="1" inputmode="numeric" required placeholder="0">
+                <small class="field-hint">A home mostra este total ao lado de “eventos registrados” e “modalidades”. Atualize conforme as assinaturas confirmadas na planilha do Drive.</small>
+              </div>
+            </div>
+            <details class="admin-help">
+              <summary>Como configurar o envio dos comprovantes Pix ao Google Drive</summary>
+              <ol>
+                <li>Abra <a href="https://script.google.com" target="_blank" rel="noopener">script.google.com</a> com a conta Google da atlética e crie um <strong>Novo projeto</strong>.</li>
+                <li>Apague o conteúdo do editor e cole o arquivo <code>apps-script/comprovantes-pix.gs</code> (está na pasta do site). Ele já aponta para a pasta de comprovantes da diretoria no Drive.</li>
+                <li>Clique em <strong>Implantar → Nova implantação → App da Web</strong>. Em <strong>Executar como</strong> escolha <em>Eu</em> e em <strong>Quem tem acesso</strong> escolha <em>Qualquer pessoa</em>.</li>
+                <li>Autorize o acesso ao Drive quando o Google pedir e copie a URL que termina em <code>/exec</code>.</li>
+                <li>Cole a URL no campo <strong>URL do envio de comprovantes Pix ao Google Drive</strong> acima, salve e publique o <code>content.js</code>.</li>
+                <li>Faça um Pix de teste com um comprovante PNG ou PDF e confira o arquivo na pasta do Drive. A pasta precisa estar compartilhada com permissão de <strong>editor</strong> para a conta que criou o script.</li>
+              </ol>
+              <p>O comprovante é validado no navegador (PDF/PNG de até 5 MB) e enviado por HTTPS ao Apps Script, que salva o arquivo na pasta da diretoria com o nome do associado e um código SHA-256. O site mostra erro e não libera a carteirinha se o envio falhar.</p>
+            </details>
+
+            <div class="form-actions">
+              <button class="btn btn-primary btn-small" type="submit">Salvar membros</button>
+            </div>
+          </form>
+
+          <p class="admin-tip">Assinatura e compras (ingressos e produtos) só aparecem para quem tem conta de membro; a conta fica salva no navegador do associado. A nova aba de pagamento (<code>pagamento.html</code>) só é liberada depois que o envio automático está configurado (link + 4 códigos entry.*). No Pix, o comprovante só é aceito com o envio ao Google Drive configurado. Na área do membro, quem já é associado pode usar a <strong>Reassociação</strong> com os valores próprios (Pix e link) definidos acima; o link do InfinitePay é por valor, então crie um link separado para a reassociação. Depois de salvar e publicar o <code>content.js</code>, as configurações novas passam a valer para todos.</p>
+        </section>
+
+        <!-- ▸ FAIXA ROLANTE -->
+        <section class="admin-panel" id="panel-faixa" role="tabpanel" aria-labelledby="tab-faixa" data-panel="faixa" hidden>
+          <div class="panel-head">
+            <div>
+              <h2>Faixa rolante</h2>
+              <p class="panel-desc">Frases que passam na faixa escura logo abaixo do cartaz principal da home. A faixa repete as frases em sequência.</p>
+            </div>
+          </div>
+
+          <form class="editor-card editor-card-static" id="form-ticker" data-form="ticker">
+            <h3>Frases da faixa</h3>
+            <div class="form-grid">
+              <div class="field field-wide">
+                <label for="tk-phrases">Uma frase por linha</label>
+                <textarea id="tk-phrases" name="tickerPhrases" rows="6" maxlength="1200" placeholder="SEJA MEMBRO DO LOBÃO&#10;MedCof&#10;MEDICINA UNIOESTE - FRANCISCO BELTRÃO"></textarea>
+                <small class="field-hint">O texto aparece exatamente como digitado (maiúsculas e minúsculas). Linhas vazias e repetidas são ignoradas; até 12 frases.</small>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary btn-small" type="submit">Salvar faixa</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- ▸ LOJA -->
+        <section class="admin-panel" id="panel-loja" role="tabpanel" aria-labelledby="tab-loja" data-panel="loja" hidden>
+          <div class="panel-head">
+            <div>
+              <h2>Loja oficial</h2>
+              <p class="panel-desc">Produtos exibidos na seção azul-marinho da home. A ordem da lista é a ordem no site.</p>
+            </div>
+            <button class="btn btn-primary btn-small" type="button" data-new="products">+ Novo produto</button>
+          </div>
+
+          <form class="editor-card" id="form-products" data-form="products" hidden>
+            <h3 data-editor-title>Novo produto</h3>
+            <div class="form-grid">
+              <div class="field">
+                <label for="pr-name">Nome do produto</label>
+                <input id="pr-name" name="name" type="text" maxlength="60" required placeholder="Ex.: Camiseta oficial">
+              </div>
+              <div class="field">
+                <label for="pr-price">Preço</label>
+                <input id="pr-price" name="price" type="text" maxlength="24" required placeholder="Ex.: R$ 89,90">
+              </div>
+              <div class="field field-wide">
+                <label for="pr-desc">Descrição curta</label>
+                <input id="pr-desc" name="desc" type="text" maxlength="90" required placeholder="Ex.: Algodão pesado · do P ao GG">
+              </div>
+              <div class="field">
+                <label for="pr-art">Ilustração</label>
+                <select id="pr-art" name="art" required>
+                  <option value="1">01 · Camiseta</option>
+                  <option value="2">02 · Moletom</option>
+                  <option value="3">03 · Jaleco</option>
+                  <option value="4">04 · Caneca</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="pr-badge">Selo <small>(opcional)</small></label>
+                <input id="pr-badge" name="badge" type="text" maxlength="24" placeholder="Ex.: Mais vendida">
+              </div>
+              <div class="field field-wide">
+                <label for="pr-link">Link de compra <small>(opcional)</small></label>
+                <input id="pr-link" name="link" type="url" maxlength="300" placeholder="https://...">
+                <small class="field-hint">Se ficar vazio, o botão <strong>Comprar</strong> abre o e-mail cadastrado na aba Contato com assunto e mensagem prontos. (O botão só aparece para quem está logado.)</small>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary btn-small" type="submit">Salvar produto</button>
+              <button class="btn btn-ghost btn-small" type="button" data-cancel>Cancelar</button>
+            </div>
+          </form>
+
+          <div class="admin-list" data-list="products"></div>
+        </section>
+
+        <!-- ▸ AVISOS + JOGOS -->
+        <section class="admin-panel" id="panel-avisos" role="tabpanel" aria-labelledby="tab-avisos" data-panel="avisos" hidden>
+          <div class="panel-block">
+            <div class="panel-head">
+              <div>
+                <h2>Mural de avisos</h2>
+                <p class="panel-desc">Avisos publicados na seção “Fica ligado” da home.</p>
+              </div>
+              <button class="btn btn-primary btn-small" type="button" data-new="notices">+ Novo aviso</button>
+            </div>
+
+            <form class="editor-card" id="form-notices" data-form="notices" hidden>
+              <h3 data-editor-title>Novo aviso</h3>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="no-date">Data</label>
+                  <input id="no-date" name="date" type="date" required>
+                </div>
+                <div class="field">
+                  <label for="no-title">Título</label>
+                  <input id="no-title" name="title" type="text" maxlength="80" required placeholder="Ex.: Inscrições abertas para o JOIA 2027">
+                </div>
+                <div class="field field-wide">
+                  <label for="no-text">Texto do aviso</label>
+                  <textarea id="no-text" name="text" rows="3" maxlength="300" required placeholder="Escreva o aviso em uma ou duas frases."></textarea>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-primary btn-small" type="submit">Salvar aviso</button>
+                <button class="btn btn-ghost btn-small" type="button" data-cancel>Cancelar</button>
+              </div>
+            </form>
+
+            <div class="admin-list" data-list="notices"></div>
+          </div>
+
+          <div class="panel-block">
+            <div class="panel-head">
+              <div>
+                <h2>Próximos jogos <span class="tab-count tab-count-dark" data-count="games">0</span></h2>
+                <p class="panel-desc">Agenda esportiva exibida ao lado do mural de avisos.</p>
+              </div>
+              <button class="btn btn-primary btn-small" type="button" data-new="games">+ Novo jogo</button>
+            </div>
+
+            <form class="editor-card" id="form-games" data-form="games" hidden>
+              <h3 data-editor-title>Novo jogo</h3>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="jg-date">Data</label>
+                  <input id="jg-date" name="date" type="text" maxlength="12" required placeholder="Ex.: 20/01">
+                </div>
+                <div class="field">
+                  <label for="jg-time">Horário</label>
+                  <input id="jg-time" name="time" type="text" maxlength="12" required placeholder="Ex.: 19h">
+                </div>
+                <div class="field">
+                  <label for="jg-sport">Modalidade</label>
+                  <input id="jg-sport" name="sport" type="text" maxlength="30" required placeholder="Ex.: Futsal">
+                </div>
+                <div class="field">
+                  <label for="jg-match">Confronto</label>
+                  <input id="jg-match" name="match" type="text" maxlength="60" required placeholder="Ex.: AAAMEDFB × X de Maio">
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-primary btn-small" type="submit">Salvar jogo</button>
+                <button class="btn btn-ghost btn-small" type="button" data-cancel>Cancelar</button>
+              </div>
+            </form>
+
+            <div class="admin-list" data-list="games"></div>
+          </div>
+        </section>
+
+        <!-- ▸ CONTATO -->
+        <section class="admin-panel" id="panel-contato" role="tabpanel" aria-labelledby="tab-contato" data-panel="contato" hidden>
+          <div class="panel-head">
+            <div>
+              <h2>Contato e loja</h2>
+              <p class="panel-desc">Esses dados atualizam os links do rodapé e o botão de compra dos produtos que não têm link próprio. O contato público é só por e-mail e Instagram.</p>
+            </div>
+          </div>
+
+          <form class="editor-card editor-card-static" id="form-settings" data-form="settings">
+            <h3>Dados de contato</h3>
+            <div class="form-grid">
+              <div class="field">
+                <label for="st-email">E-mail</label>
+                <input id="st-email" name="email" type="email" maxlength="80" required placeholder="contato@aaamedfb.com.br">
+                <small class="field-hint">Aparece no rodapé, no contato, na área do membro e nos pedidos de produto sem link próprio.</small>
+              </div>
+              <div class="field">
+                <label for="st-instagram">Instagram <small>(com ou sem @)</small></label>
+                <input id="st-instagram" name="instagram" type="text" maxlength="41" pattern="@?[A-Za-z0-9._]{1,40}" required placeholder="aaamedfb" autocapitalize="none" spellcheck="false">
+              </div>
+              <div class="field field-wide">
+                <label for="st-shopnote">Frase da loja <small>(opcional)</small></label>
+                <input id="st-shopnote" name="shopNote" type="text" maxlength="90" placeholder="Ex.: Pedidos on-line · Retirada na faculdade">
+                <small class="field-hint">Aparece ao lado do título “Loja oficial”. Deixe em branco para esconder.</small>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary btn-small" type="submit">Salvar contato</button>
+            </div>
+          </form>
+
+          <p class="admin-tip">Os números da home são calculados a partir dos registros: <strong>eventos registrados</strong> (total de eventos cadastrados), <strong>modalidades</strong> (modalidades diferentes nos jogos cadastrados) e <strong>membros registrados</strong> (número definido na aba Membros). Textos de apresentação e o restante do layout continuam editáveis direto em <code>index.html</code>.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer footer-min">
+    <div class="container footer-bottom">
+      <span>© <span id="ano">2026</span> Sanguinária · AAAMEDFB</span>
+      <a href="index.html">Voltar ao site →</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/admin.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

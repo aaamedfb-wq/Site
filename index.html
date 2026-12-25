@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanguinária · AAAMEDFB — Atlética de Medicina de Francisco Beltrão</title>
+  <meta name="description" content="Site oficial da Sanguinária (AAAMEDFB): assinatura de membro, conta e carteirinha de associado, próximos eventos, loja oficial, avisos e jogos da atlética de medicina de Francisco Beltrão.">
+  <meta name="theme-color" content="#0b1c33">
+  <meta property="og:title" content="Sanguinária · AAAMEDFB — Atlética de Medicina de Francisco Beltrão">
+  <meta property="og:description" content="Assinatura de membro, festas, jogos, loja oficial e a área do associado com carteirinha digital.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/img/mascote.webp" type="image/webp">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500..900&amp;family=IBM+Plex+Mono:wght@500;600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Boletim oficial · AAAMEDFB</span>
+      <span>Francisco Beltrão — PR</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Sanguinária · AAAMEDFB — início">
+        <img class="brand-mascot" src="assets/img/lobo.webp" alt="" width="420" height="587" aria-hidden="true">
+        <span class="brand-name">Sanguinária<small>AAAMEDFB · Medicina</small></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#eventos">Eventos</a>
+        <a href="#membros">Membros</a>
+        <a href="#loja">Loja</a>
+        <a href="#avisos">Avisos</a>
+        <a href="medcof.html">MedCof</a>
+        <a class="nav-account" data-account-link href="conta.html"><span data-account-label>Entrar</span></a>
+        <a class="nav-cta" data-instagram href="https://www.instagram.com/aaamedfb" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-meta reveal">
+            <span>Atlética de Medicina</span>
+            <span>Unioeste</span>
+            <span>Francisco Beltrão/PR</span>
+          </p>
+          <h1 class="hero-title reveal" id="hero-title" style="--d:.05s">
+            <span class="hero-line">Bem-vindos,</span>
+            <span class="hero-line hero-line-accent">Sanguinários</span>
+          </h1>
+          <p class="hero-sub reveal" style="--d:.1s">Festa, esporte e amizade na atlética de Medicina de Francisco Beltrão. A Sanguinária — AAAMEDFB — é feita de gente que joga junto, comemora junto e não deixa ninguém no banco.</p>
+          <div class="hero-actions reveal" style="--d:.15s">
+            <a class="btn btn-primary" href="#eventos">Ver agenda <span aria-hidden="true">↓</span></a>
+            <a class="link-arrow" href="#membros">Seja membro <span aria-hidden="true">→</span></a>
+            <a class="link-arrow" href="#loja">Loja oficial <span aria-hidden="true">→</span></a>
+          </div>
+          <!-- Números calculados pelo site.js a partir dos registros (eventos, membros e modalidades) -->
+          <ul class="hero-stats reveal" style="--d:.2s" aria-label="A Sanguinária em números">
+            <li><strong data-stat="events">—</strong><span>eventos registrados</span></li>
+            <li><strong data-stat="members">—</strong><span>membros registrados</span></li>
+            <li><strong data-stat="modalities">—</strong><span>modalidades</span></li>
+          </ul>
+        </div>
+
+        <!-- O cartaz é atualizado pelo site.js com os dados do primeiro evento -->
+        <div class="hero-poster-wrap reveal" style="--d:.15s">
+          <figure class="hero-poster">
+            <div class="poster-top">
+              <span>Próximo evento</span>
+              <span>Cartaz 01</span>
+            </div>
+            <div class="poster-art">
+              <img src="assets/img/mascote.webp" width="760" height="667" alt="Mascote oficial da Sanguinária: lobo com o letreiro AAAMEDFB e Medicina Unioeste" fetchpriority="high">
+            </div>
+            <div class="poster-headline">
+              <p class="poster-kicker">Sexta · 26 de fevereiro</p>
+              <h2 class="poster-title">Festa de Abertura <em>2027</em></h2>
+            </div>
+            <figcaption class="poster-stub">
+              <div class="poster-info">
+                <span class="poster-venue">Clube Municipal · 22h</span>
+                <span class="poster-price"><small>lote 1</small>R$ 25</span>
+              </div>
+              <a class="btn btn-small btn-primary" href="#eventos">Garantir <span aria-hidden="true">↓</span></a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <noscript>
+      <p class="noscript-note">Ative o JavaScript do navegador para ver a agenda de eventos, a loja, a assinatura de membro e os avisos.</p>
+    </noscript>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>SEJA MEMBRO DO LOBÃO</span><i></i>
+          <span>MedCof</span><i></i>
+          <span>MEDICINA UNIOESTE - FRANCISCO BELTRÃO</span><i></i>
+        </div>
+        <div class="ticker-group">
+          <span>SEJA MEMBRO DO LOBÃO</span><i></i>
+          <span>MedCof</span><i></i>
+          <span>MEDICINA UNIOESTE - FRANCISCO BELTRÃO</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="eventos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">01 — Agenda oficial</p>
+            <h2>Próximos eventos</h2>
+          </div>
+          <a class="link-arrow" data-instagram href="https://www.instagram.com/aaamedfb" target="_blank" rel="noopener">Ver todos <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <!-- Preenchido pelo site.js com os eventos de assets/js/content.js -->
+        <div class="event-grid"></div>
+      </div>
+    </section>
+
+    <!-- ▸ ASSINATURA DE MEMBRO (estados controlados pelo site.js + auth-core.js) -->
+    <section class="section section-member" id="membros" aria-labelledby="membros-title">
+      <div class="container">
+        <div class="member-grid">
+          <div class="member-copy reveal">
+            <p class="eyebrow">02 — Assinatura de membro</p>
+            <h2 class="member-title" id="membros-title">Assinatura <span>de membro</span></h2>
+            <p class="member-lead">Apoie a Sanguinária e faça parte oficialmente da Alcateia. Entre na sua conta, preencha sua ficha com foto, escolha a forma de pagamento e receba sua carteirinha de associado assim que o pagamento for confirmado.</p>
+            <div class="member-price">
+              <p class="member-price-kicker">Valor da assinatura</p>
+              <p class="member-price-value"><strong data-member-price>R$ 110,00</strong> <span data-member-price-note>no Pix · por ano</span></p>
+              <p class="member-price-alt">ou <strong data-member-link-price>R$ 130,00</strong> no link digital</p>
+            </div>
+            <ol class="member-steps">
+              <li><strong>Entre ou crie sua conta</strong></li>
+              <li><strong>Preencha a ficha e escolha o pagamento</strong></li>
+              <li><strong>Pague e libere sua carteirinha</strong></li>
+            </ol>
+          </div>
+
+          <div class="member-card reveal" style="--d:.1s">
+            <div class="member-card-top">
+              <span>Ficha de assinatura</span>
+              <span>AAAMEDFB · Membros</span>
+            </div>
+
+            <!-- Visitante sem conta -->
+            <div class="member-off" data-member-off>
+              <span class="member-lock" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="10.5" width="16" height="10.5" rx="1.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 14.5v3"/></svg>
+              </span>
+              <p class="member-off-title">Entre para assinar</p>
+              <p class="member-off-text">A assinatura de membro e as compras de ingressos e produtos são exclusivas para quem tem conta na Sanguinária. Entre com seu e-mail e senha ou crie sua conta em poucos segundos.</p>
+              <div class="member-off-actions">
+                <a class="btn btn-primary" data-member-login-link href="conta.html?next=index.html%23membros">Entrar na minha conta <span aria-hidden="true">→</span></a>
+                <a class="btn btn-ghost" data-member-signup-link href="conta.html?modo=criar&amp;next=index.html%23membros">Criar conta</a>
+              </div>
+              <p class="member-off-note">Sua conta fica salva neste navegador. A ficha e a foto só são liberadas depois do login.</p>
+            </div>
+
+            <!-- Membro logado, ainda sem assinatura -->
+            <div class="member-onboarding" data-member-onboarding hidden>
+              <div class="member-account-bar">
+                <span>Conta conectada</span>
+                <strong data-member-account-email>—</strong>
+              </div>
+
+              <!-- Etapa 1: ficha + forma de pagamento -->
+              <div class="member-step" data-member-step="ficha">
+                <div class="member-step-head">
+                  <span class="member-step-num" aria-hidden="true">01</span>
+                  <div>
+                    <p class="member-step-kicker">Etapa 1 de 2</p>
+                    <h3 class="member-step-title">Ficha e forma de pagamento</h3>
+                  </div>
+                </div>
+
+                <form class="member-form" id="memberForm" data-member-form novalidate>
+                  <div class="member-fields">
+                    <div class="member-field member-field-wide">
+                      <label for="m-nome">Nome completo</label>
+                      <input id="m-nome" name="nome" type="text" autocomplete="name" maxlength="120" placeholder="Ex.: Maria Souza" aria-describedby="m-nome-err" required>
+                      <p class="member-error" id="m-nome-err" hidden></p>
+                    </div>
+                    <div class="member-field">
+                      <label for="m-cpf">CPF</label>
+                      <input id="m-cpf" name="cpf" type="text" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="000.000.000-00" aria-describedby="m-cpf-err" required>
+                      <p class="member-error" id="m-cpf-err" hidden></p>
+                    </div>
+                    <div class="member-field">
+                      <label for="m-ra">RA</label>
+                      <input id="m-ra" name="ra" type="text" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="Ex.: 123456789" aria-describedby="m-ra-err" required>
+                      <p class="member-error" id="m-ra-err" hidden></p>
+                    </div>
+                  </div>
+
+                  <div class="member-photo-field">
+                    <div class="member-photo-preview" data-member-photo-preview>
+                      <img data-member-photo-img alt="" width="96" height="96" hidden>
+                      <span class="member-photo-placeholder" data-member-photo-placeholder aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="8.5" r="3.5"/><path d="M4.5 20.5c.8-3.8 3.8-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg>
+                      </span>
+                    </div>
+                    <div class="member-photo-copy">
+                      <p class="member-photo-label">Foto para a carteirinha</p>
+                      <p class="member-photo-hint" id="m-foto-hint">JPG, PNG ou WebP de até 100 MB. A imagem é recortada em quadrado e otimizada para a carteirinha.</p>
+                      <div class="member-photo-actions">
+                        <input id="m-foto" name="foto" type="file" accept="image/*" hidden data-member-photo-input aria-label="Escolher foto para a carteirinha" aria-describedby="m-foto-hint m-foto-err">
+                        <button class="btn btn-ghost btn-small member-photo-btn" type="button" data-member-photo-trigger aria-describedby="m-foto-hint">Escolher foto</button>
+                        <span class="member-photo-file" data-member-photo-file>Nenhuma foto escolhida</span>
+                      </div>
+                      <p class="member-error" id="m-foto-err" role="alert" hidden></p>
+                    </div>
+                  </div>
+
+                  <fieldset class="member-pay">
+                    <legend>Forma de pagamento</legend>
+                    <div class="member-pay-options">
+                      <label class="pay-option">
+                        <input class="pay-option-input" type="radio" name="paymentMethod" value="pix" data-member-payment>
+                        <span class="pay-option-body">
+                          <span class="pay-option-text">
+                            <strong>Pix</strong>
+                          </span>
+                        </span>
+                      </label>
+                      <label class="pay-option">
+                        <input class="pay-option-input" type="radio" name="paymentMethod" value="link" data-member-payment>
+                        <span class="pay-option-body">
+                          <span class="pay-option-text">
+                            <strong>Link digital</strong>
+                          </span>
+                        </span>
+                      </label>
+                    </div>
+                    <p class="member-error" id="m-payment-err" role="alert" hidden></p>
+                  </fieldset>
+
+                  <p class="member-error member-error-box" id="m-form-err" role="alert" hidden></p>
+                  <button class="btn btn-primary btn-block member-submit" type="submit" data-member-submit><span data-member-submit-label>Enviar ficha e abrir pagamento</span> <span aria-hidden="true">→</span></button>
+                </form>
+              </div>
+
+              <!-- Etapa 2: pagamento pendente -->
+              <div class="member-step" data-member-step="form" hidden>
+                <div class="member-step-head">
+                  <span class="member-step-num" aria-hidden="true">02</span>
+                  <div>
+                    <p class="member-step-kicker">Etapa 2 de 2</p>
+                    <h3 class="member-step-title">Conclua o pagamento</h3>
+                  </div>
+                </div>
+
+                <div class="member-summary" data-member-summary></div>
+
+                <div class="member-confirm-box">
+                  <p class="member-confirm-title" data-member-pending-title>Pagamento pendente</p>
+                  <p class="member-confirm-text" data-member-pending-text></p>
+                  <p class="member-popup-note" data-member-popup-note role="status" hidden>A nova aba foi bloqueada pelo navegador. Toque em <strong>Abrir aba de pagamento</strong> para continuar.</p>
+                  <a class="btn btn-primary btn-block" data-member-pending-link href="pagamento.html" target="_blank" rel="noopener">Abrir aba de pagamento <span aria-hidden="true">↗</span></a>
+                </div>
+
+                <div class="member-step-actions">
+                  <button class="btn btn-ghost" type="button" data-member-edit-step>Editar ficha</button>
+                </div>
+                <p class="member-privacy">A carteirinha é liberada automaticamente assim que o pagamento for confirmado na aba de pagamento. Se a aba não abriu, use o botão acima.</p>
+              </div>
+            </div>
+
+            <!-- Associado: sucesso + atalho para a carteirinha -->
+            <div class="member-done" data-member-done hidden>
+              <div class="member-done-head">
+                <span class="member-done-mark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                </span>
+                <div>
+                  <p class="member-done-kicker">Assinatura liberada</p>
+                  <h3 class="member-done-title" tabindex="-1" data-member-done-title>Carteirinha liberada!</h3>
+                </div>
+              </div>
+              <p class="member-done-text" data-member-done-text></p>
+              <div class="member-mini" data-member-mini></div>
+              <div class="member-paybox" data-member-paybox-done></div>
+              <div class="member-done-actions">
+                <a class="btn btn-primary" href="membro.html">Abrir minha carteirinha <span aria-hidden="true">→</span></a>
+                <a class="btn btn-ghost" href="membro.html#reassociacao">Reassociar <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="loja">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">03 — Vista o manto</p>
+            <h2>Loja oficial</h2>
+          </div>
+          <p class="section-note" data-shop-note>Pedidos on-line · Retirada na faculdade</p>
+        </div>
+
+        <!-- Preenchido pelo site.js com os produtos de assets/js/content.js -->
+        <div class="shop-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-last" id="avisos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">04 — Fica ligado</p>
+            <h2>Mural de avisos</h2>
+          </div>
+        </div>
+
+        <div class="notice-layout">
+          <!-- Preenchido pelo site.js com os avisos de assets/js/content.js -->
+          <div class="notice-list"></div>
+
+          <aside class="games-card reveal" style="--d:.1s" aria-labelledby="jogos-title">
+            <p class="games-kicker">Agenda esportiva</p>
+            <h3 id="jogos-title">Próximos jogos</h3>
+            <!-- Preenchido pelo site.js com os jogos de assets/js/content.js -->
+            <ul class="games-list"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#topo" aria-label="AAAMEDFB · Sanguinária — voltar ao início">
+          <img src="assets/img/wordmark.webp" width="640" height="197" alt="AAAMEDFB" loading="lazy">
+        </a>
+        <p><strong>Sanguinária</strong> — Associação Atlética Acadêmica de Medicina de Francisco Beltrão. Esporte, cultura e amizade dentro e fora da faculdade.</p>
+        <div class="socials">
+          <a data-instagram href="https://www.instagram.com/aaamedfb" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
+          <a data-email href="mailto:contato@aaamedfb.com.br">E-mail <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Links do site">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#membros">Membros</a></li>
+          <li><a href="#loja">Loja</a></li>
+          <li><a href="#avisos">Avisos</a></li>
+          <li><a href="medcof.html">Parceria MedCof</a></li>
+          <li><a data-account-link href="conta.html">Área do membro</a></li>
+          <li><a href="admin.html">Painel do moderador</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h4>Fale com a gente</h4>
+        <ul>
+          <li><a data-instagram href="https://www.instagram.com/aaamedfb" target="_blank" rel="noopener"><span data-instagram-text>@aaamedfb</span></a></li>
+          <li><a data-email href="mailto:contato@aaamedfb.com.br"><span data-email-text>contato@aaamedfb.com.br</span></a></li>
+          <li>Francisco Beltrão · PR</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="ano">2026</span> Sanguinária · AAAMEDFB. Todos os direitos reservados.</span>
+      <span>Feito pela diretoria · Francisco Beltrão, PR</span>
+    </div>
+    <p class="footer-masthead" aria-hidden="true">Sanguinária</p>
+  </footer>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/auth-core.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
